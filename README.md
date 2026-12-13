@@ -48,6 +48,5 @@ Relevant coursework: Natural Language Processing, Natural Language Systems, Mach
 ## Contact
 
 - Email: abdulraheem.arhex@gmail.com
-- Phone: +49 152 05898966
 - GitHub: https://github.com/i-abdul-raheem
 - Location: Marburg, Germany
